@@ -1,0 +1,17 @@
+{
+  "name": "restapi",
+  "version": "2.0.0",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "User REST API with Clean Architecture",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.19.0",
+    "body-parser": "^1.20.2"
+  }
+}
